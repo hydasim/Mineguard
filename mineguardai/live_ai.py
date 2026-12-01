@@ -14,7 +14,7 @@ from firebase_admin import credentials, db
 # -------------------------------
 
 DATABASE_URL = (
-    "https://gearbyte-team-default-rtdb.firebaseio.com"
+    "replace with your firevase realtime database"
 )
 
 CREDENTIALS_PATH = os.environ.get(
