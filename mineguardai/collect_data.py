@@ -6,7 +6,7 @@ import firebase_admin
 from firebase_admin import credentials, db
 
 DATABASE_URL = (
-    "https://gearbyte-team-default-rtdb.firebaseio.com"
+    "replace this with your firebase realtime database link"
 )
 
 cred_path = os.environ["GOOGLE_APPLICATION_CREDENTIALS"]
